@@ -1,0 +1,86 @@
+/* The Studio's own plain look. Nothing here affects the website. */
+.studio { --line: #d9d9de; --blue: #1f55d8; min-height: 100dvh; background: #f6f6f8; color: #1a1a1f; color-scheme: light; font-size: 16px; line-height: 1.5; }
+.studio :focus-visible { outline-color: var(--blue); }
+.studio a { color: var(--blue); }
+.studio h1 { font-size: 28px; font-weight: 750; line-height: 1.2; }
+.studio h2 { font-size: 20px; font-weight: 700; }
+.studio small { display: block; color: #5c5c66; font-size: 14px; }
+.studio button, .studio-main { min-height: 40px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font-weight: 600; cursor: pointer; }
+.studio button:hover { border-color: #8d8d98; }
+.studio button:disabled { opacity: 0.45; cursor: default; }
+.studio button[aria-pressed="true"] { background: #1a1a1f; color: #fff; }
+.studio .studio-main { background: var(--blue); border-color: var(--blue); color: #fff; }
+.studio .studio-remove, .studio .studio-error { color: #b3261e; }
+.studio .studio-good { color: #17663a; }
+.studio input:not([type="checkbox"], [type="file"], [type="color"]), .studio textarea, .studio select { display: block; width: 100%; padding: 9px 12px; border: 1px solid #b9b9c2; border-radius: 8px; background: #fff; color: inherit; font-weight: 400; }
+.studio [aria-invalid="true"] { border-color: #b3261e !important; }
+.studio input[type="search"] { max-width: 340px; margin-bottom: 12px; }
+
+.studio-door { max-width: 420px; margin: 0 auto; padding: 12vh 20px 60px; }
+.studio-door form { display: grid; gap: 20px; margin-top: 24px; }
+.studio-door label, .studio-field > label { display: block; font-weight: 600; }
+.studio-door label input { margin-top: 6px; }
+.studio-door .studio-field { font-weight: 600; }
+.studio-qr { width: 200px; margin: 10px 0; }
+
+.studio-shell { display: grid; grid-template-columns: 220px minmax(0, 1fr); }
+.studio-shell > nav { position: sticky; top: 0; height: 100dvh; overflow-y: auto; padding: 20px 12px; background: #fff; border-right: 1px solid var(--line); }
+.studio-shell > nav a { display: block; padding: 6px 10px; border-radius: 6px; color: inherit; }
+.studio-shell > nav a:hover { background: #f0f0f4; }
+.studio-shell > nav a[aria-current] { background: #e5ecfd; color: var(--blue); font-weight: 650; }
+.studio-shell > nav .studio-name { margin-bottom: 10px; font-weight: 800; }
+.studio-shell > nav p { margin: 16px 10px 4px; color: #5c5c66; font-size: 14px; }
+.studio-shell > nav form { margin: 24px 10px 0; }
+.studio-shell > main { width: 100%; max-width: 860px; padding: 32px 36px 100px; }
+.studio-shell > main:has(.studio-table) { max-width: none; }
+.studio-shell main > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.studio-shell main > p { margin-bottom: 16px; }
+.studio details { margin-top: 36px; }
+.studio summary { cursor: pointer; font-weight: 650; }
+
+.studio-list { margin: 12px 0; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.studio-list li { display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
+.studio-list li + li { border-top: 1px solid var(--line); }
+.studio-list li > :is(a, span) { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.studio-list img { width: 48px; height: 48px; border-radius: 6px; object-fit: cover; }
+.studio-list em { color: #8a5a00; font-style: normal; font-size: 14px; }
+.studio-hidden { color: #5c5c66; }
+
+.studio-form, .studio-form fieldset, .studio-row { display: grid; gap: 20px; }
+.studio-field > label span { color: #5c5c66; font-weight: 400; }
+.studio-field > label { margin-bottom: 6px; }
+.studio-field > small { margin-top: 4px; }
+.studio-tick { font-weight: 600; }
+.studio-form fieldset { padding: 18px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.studio-form legend { padding: 0 6px; font-weight: 700; }
+.studio-row { padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.studio-row > div:last-child { display: flex; flex-wrap: wrap; gap: 8px; }
+.studio-image { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.studio-image img { max-width: 160px; max-height: 120px; border-radius: 8px; }
+.studio-form > footer { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 0; background: #f6f6f8; border-top: 1px solid var(--line); }
+.studio-form > footer p { width: 100%; font-weight: 600; }
+
+.studio-shell > .studio-page { display: grid; grid-template: auto 1fr / minmax(0, 1fr) auto; max-width: none; height: 100dvh; padding: 0; }
+.studio-page > header { grid-column: 1 / -1; justify-content: flex-start !important; margin: 0 !important; padding: 10px 16px; background: #fff; border-bottom: 1px solid var(--line); }
+.studio-page > header span { flex: 1; }
+.studio-page > iframe { width: 100%; height: 100%; border: 0; }
+.studio-page > aside { width: 400px; overflow-y: auto; padding: 20px; background: #f6f6f8; border-left: 1px solid var(--line); }
+.studio-page > aside > header { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.studio-page > aside > p { margin-bottom: 14px; }
+
+.studio-table { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.studio-table :is(th, td) { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.studio-table td { max-width: 320px; overflow-wrap: anywhere; }
+.studio-table td:first-child, .studio-table th { white-space: nowrap; }
+.studio-tabs { display: flex; gap: 20px; }
+.studio-tabs [aria-current] { color: inherit; font-weight: 700; }
+
+@media (max-width: 800px) {
+  .studio-shell { grid-template-columns: minmax(0, 1fr); }
+  .studio-shell > nav { position: static; display: flex; gap: 4px; height: auto; padding: 10px; white-space: nowrap; }
+  .studio-shell > nav :is(p, small, .studio-name) { display: none; }
+  .studio-shell > nav form { margin: 0; }
+  .studio-shell > main { padding: 24px 18px 80px; }
+  .studio-shell > .studio-page { height: calc(100dvh - 64px); }
+  .studio-page > aside { position: fixed; inset: auto 0 0; width: auto; max-height: 70dvh; border-top: 1px solid var(--line); }
+}

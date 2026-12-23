@@ -1,0 +1,49 @@
+/* From React Bits' DriftWall (see DriftWall.LICENSE.txt) */
+.drift-wall {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  perspective: 1200px;
+}
+.drift-plane {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  transform: translate(-50%, -50%) scale(1.18) rotateX(16deg) rotateY(-14deg) translateZ(-120px);
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.drift-col,
+.drift-tile {
+  transform-style: preserve-3d;
+}
+.drift-col {
+  will-change: transform;
+}
+.drift-tile {
+  width: 238px;
+  height: 338px;
+  padding: 9px;
+}
+.drift-tile > span {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--color-ink-800);
+  opacity: 0.62;
+  transition:
+    transform 0.7s var(--ease-soft),
+    opacity 0.45s ease;
+}
+.drift-tile:hover > span {
+  opacity: 1;
+  transform: translateZ(64px);
+}
+.drift-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

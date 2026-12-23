@@ -1,0 +1,100 @@
+/* Layout from ThreeUI's "Character Filmstrip" (see BoardCarousel.tsx) in Naqaab's colours. */
+.board-stage {
+  position: relative;
+  height: clamp(330px, 27vw, 520px);
+  overflow: clip;
+  isolation: isolate;
+  container-type: inline-size;
+  cursor: default;
+  user-select: none;
+  touch-action: pan-y; /* vertical swipes keep scrolling the page */
+  background: radial-gradient(closest-side, rgba(226, 182, 95, 0.1), transparent); /* a soft gold light on the page's own background */
+}
+.board-deck {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+.board-card {
+  --focus: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: clamp(177px, 19.3cqw, 340px);
+  aspect-ratio: 0.72;
+  padding: 7px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--color-gold) calc(var(--focus) * 100%), var(--color-ink-500));
+  border-radius: 14px;
+  background: var(--color-ink-850);
+  box-shadow: 0 calc(10px + var(--focus) * 24px) calc(18px + var(--focus) * 36px) rgba(0, 0, 0, 0.55);
+  outline: none;
+  transform: translate(-50%, -50%);
+  will-change: transform, opacity;
+  cursor: pointer;
+}
+.board-card:focus-visible {
+  box-shadow: 0 0 0 4px var(--color-gold);
+}
+.board-portrait {
+  position: absolute;
+  inset: 7px 7px 30%;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+  background: linear-gradient(160deg, var(--color-ink-600), var(--color-ink-800));
+}
+.board-portrait img {
+  object-fit: cover;
+  transform: scale(calc(1.04 + (1 - var(--focus)) * 0.06));
+  filter: sepia(calc((1 - var(--focus)) * 0.24)) saturate(calc(0.66 + var(--focus) * 0.34)) contrast(1.04);
+}
+.board-initials {
+  color: color-mix(in srgb, var(--color-gold) calc(var(--focus) * 100%), var(--color-paper-200));
+  font-size: clamp(56px, 7cqw, 120px);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+/* Larger text than the original, and it wraps: these are real names and roles that must be readable. */
+.board-footer {
+  position: absolute;
+  inset: auto 7px 7px;
+  height: calc(30% - 7px);
+  display: grid;
+  align-items: center;
+  padding: 0 clamp(10px, 1.1cqw, 16px);
+  border-radius: 0 0 8px 8px;
+  background: var(--color-ink-950);
+  text-align: center;
+}
+.board-name,
+.board-role {
+  display: block;
+  text-transform: uppercase;
+}
+.board-name {
+  color: var(--color-paper);
+  font-size: clamp(12px, 1.15cqw, 19px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+.board-role {
+  margin-top: 4px;
+  color: var(--color-gold);
+  font-size: clamp(10px, 0.9cqw, 15px);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+}
+@media (max-width: 833px) {
+  .board-stage {
+    height: 600px;
+  }
+}
+@container (max-width: 650px) {
+  .board-card {
+    width: clamp(163px, 54cqw, 207px);
+  }
+}

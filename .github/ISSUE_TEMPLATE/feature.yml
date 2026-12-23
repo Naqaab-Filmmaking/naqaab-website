@@ -1,0 +1,26 @@
+name: Feature / change
+description: Something new to build, or a change to how the site works.
+labels: ["feature"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Who is it for, and what problem does it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should it do?
+    validations:
+      required: true
+  - type: input
+    id: prd
+    attributes:
+      label: PRD / Notion reference
+      placeholder: Link to the PRD section, Backlog row or Decision Log entry
+  - type: dropdown
+    id: release
+    attributes:
+      label: Release
+      options: [R1 launch (15 Dec 2026), R1.1 NQ Picks (Feb 2027), Later]

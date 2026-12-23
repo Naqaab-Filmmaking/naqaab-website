@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Content change (films, events, banners, announcements)
+    url: https://github.com/Naqaab-Filmmaking/naqaab-web/blob/main/STUDIO.md
+    about: Designated developers edit content in Naqaab Studio, not through code. See the guide.
+  - name: Project hub (PRD, decisions, status)
+    url: https://app.notion.com/p/4230b0b9891f81619187c036fed021e0
+    about: Product decisions, the PRD and the build status live in Notion.

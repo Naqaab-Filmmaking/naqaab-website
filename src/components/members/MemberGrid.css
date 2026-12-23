@@ -1,0 +1,42 @@
+/* At rest, each small portrait looks like a numbered frame from a film contact sheet.
+   As the original lens animation brings it forward, the frame quietly gets out of the way. */
+.member-portrait-tile {
+  border-radius: calc(5% + var(--near) * 9%);
+  background: var(--color-paper-200);
+  box-shadow:
+    inset 0 0 0 calc(4px - var(--near) * 3px) var(--color-paper-200),
+    0 calc(3px + var(--near) * 7px) calc(8px + var(--near) * 14px) rgba(0, 0, 0, 0.3);
+  clip-path: polygon(6% 0, 94% 0, 100% 6%, 100% 94%, 94% 100%, 6% 100%, 0 94%, 0 6%);
+  transition: border-radius 220ms ease, box-shadow 220ms ease;
+}
+.member-portrait-tile::after {
+  position: absolute;
+  inset: 3px;
+  z-index: 2;
+  border: 1px dashed color-mix(in srgb, var(--color-ink-950) 46%, transparent);
+  content: "";
+  opacity: calc(0.82 - var(--near) * 0.7);
+  pointer-events: none;
+}
+.member-stamp-code {
+  position: absolute;
+  right: 5%;
+  top: 5%;
+  z-index: 3;
+  padding: 2px 3px;
+  border: 1px solid color-mix(in srgb, var(--color-gold) 70%, transparent);
+  color: var(--color-gold);
+  background: color-mix(in srgb, var(--color-ink-950) 78%, transparent);
+  font-size: clamp(5px, 8cqw, 9px);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  opacity: calc(0.9 - var(--near) * 0.7);
+  transform: rotate(4deg);
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .member-portrait-tile {
+    transition: none;
+  }
+}
