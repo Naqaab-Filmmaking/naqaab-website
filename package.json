@@ -36,7 +36,7 @@
     "lighthouse": "^13.7.0",
     "read-excel-file": "^9.3.20",
     "tailwindcss": "4.3.5",
-    "typescript": "^5"
+    "typescript": "^7"
   },
   "description": "Naqaab Filmmaking (MIT Manipal) website: films, events, recruitment and the NQ Picks community.",
   "engines": {
